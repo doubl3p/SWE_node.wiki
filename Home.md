@@ -11,7 +11,7 @@ Links zum einarbeiten:
 * [GIT und Versionierungskontrolle](http://www.thewebhatesme.com/entwicklung/git-fuer-einsteiger/)
 * [GIT der einfache Einstieg](http://rogerdudler.github.io/git-guide/index.de.html)
 
-Was ihr noch herunter laden solltet
+GitHub-Account erstellen und was ihr noch herunter laden solltet:
 
 * [Sourcetree (GIT Client)](http://www.sourcetreeapp.com/)
 * [GITHUB](https://github.com/)
