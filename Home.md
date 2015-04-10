@@ -13,6 +13,6 @@ Links zum einarbeiten:
 
 GitHub-Account erstellen und was ihr noch herunter laden solltet:
 
-* [Sourcetree (GIT Client)](http://www.sourcetreeapp.com/)
-* [GITHUB](https://github.com/)
+* [Sourcetree (GIT Client)](http://www.sourcetreeapp.com/) --> den nutzen wir! 
+* [GITHUB (GIT Client)](https://github.com/)
 
